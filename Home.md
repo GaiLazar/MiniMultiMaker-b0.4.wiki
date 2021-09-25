@@ -2,9 +2,11 @@ Welcome to the MiniMultiMaker-b0.4 wiki!
 
 the MMM is made from maker to makers as a tool that let u test tinge  fast whiteout the need to program IO/PWM/ADC/uart and more
 
-it need more work and i hope it will help the new makers a good start
+it need more work and i hope it will help the new makers and give them good start
 
 everting work the ESP32 u don't need internet....it can run local or just on smartphone 
+
+build on ESP32 wrover-B 4MB ttgo T7 V1.3
 
 connect to the wifi of ESP32-SETUP at 192.1684.1 (login whit "User" "password")
 

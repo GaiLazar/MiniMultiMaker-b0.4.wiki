@@ -4,6 +4,8 @@ the MMM is made from maker to makers as a tool that let u test tinge  fast white
 
 it need more work and i hope it will help the new makers a good start
 
+everting work the ESP32 u don't need internet....it can run local or just on smartphone 
+
 connect to the wifi of ESP32-SETUP at 192.1684.1 (login whit "User" "password")
 
 ![login page](https://github.com/GaiLazar/MiniMultiMaker-b0.4/blob/main/images/Untitled.png)
